@@ -1,1 +1,1912 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moon Hair Saloon | Best Men's Barbershop in Gujranwala</title>
+  <meta name="description" content="Moon Hair Saloon — Gujranwala's sharpest men-only barbershop. Precision skin fades, beard sculpting, hot towel shaves, and signature cuts. Open Mon–Sun, 8 AM – 11 PM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#EDEDED',
+            ink: '#0A0A0A',
+            muted: '#6B6B6B',
+          },
+          fontFamily: {
+            display: ['Archivo', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            card: '24px',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-light: #EDEDED;
+      --bg-dark: #0A0A0A;
+      --text-dark: #0A0A0A;
+      --text-light: #FFFFFF;
+      --text-muted: #6B6B6B;
+      --border-light: rgba(0, 0, 0, 0.08);
+      --border-dark: rgba(255, 255, 255, 0.14);
+    }
 
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .font-display {
+      font-family: 'Archivo', 'Inter', system-ui, sans-serif;
+    }
+
+    /* Strict monochrome photography filter */
+    .bw-photo {
+      filter: grayscale(100%) contrast(1.1);
+    }
+
+    /* Display typography */
+    .hero-word {
+      font-family: 'Archivo', 'Inter', sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+      line-height: 0.84;
+    }
+
+    .text-outline-dark {
+      color: transparent;
+      -webkit-text-stroke: 2.5px #0A0A0A;
+    }
+    @media (min-width: 768px) {
+      .text-outline-dark {
+        -webkit-text-stroke: 3.5px #0A0A0A;
+      }
+    }
+
+    .text-outline-light {
+      color: transparent;
+      -webkit-text-stroke: 1.75px #FFFFFF;
+    }
+    @media (min-width: 768px) {
+      .text-outline-light {
+        -webkit-text-stroke: 2.5px #FFFFFF;
+      }
+    }
+
+    .text-outline-footer {
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.28);
+    }
+    @media (min-width: 768px) {
+      .text-outline-footer {
+        -webkit-text-stroke: 2px rgba(255, 255, 255, 0.32);
+      }
+    }
+
+    /* Subtle hairline borders */
+    .hairline {
+      border-color: var(--border-light);
+    }
+    .hairline-dark {
+      border-color: var(--border-dark);
+    }
+
+    /* Header scrolled state */
+    #site-header {
+      transition: background-color 0.35s ease, backdrop-filter 0.35s ease, border-color 0.35s ease, padding 0.35s ease;
+    }
+    #site-header.scrolled {
+      background-color: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    /* Hero entrance animations */
+    @keyframes slideUpStagger {
+      0% {
+        opacity: 0;
+        transform: translateY(48px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes heroImageIn {
+      0% {
+        opacity: 0;
+        transform: scale(1.1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .anim-slide-1 {
+      animation: slideUpStagger 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+    }
+    .anim-slide-2 {
+      animation: slideUpStagger 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+    }
+    .anim-hero-img {
+      animation: heroImageIn 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+    }
+    .anim-fade-1 {
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+    }
+    .anim-fade-2 {
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.48s both;
+    }
+
+    /* Scroll reveal utility */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Infinite marquee strip */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Word-by-word scroll manifesto */
+    .manifesto-word {
+      display: inline-block;
+      opacity: 0.2;
+      transition: opacity 0.25s ease-out;
+      will-change: opacity;
+    }
+
+    /* Services interactive hover */
+    .service-row {
+      transition: background-color 0.35s ease, padding 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .service-row .service-inner {
+      transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .service-row .service-plus {
+      transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, color 0.3s ease;
+    }
+    @media (min-width: 1024px) {
+      .service-row:hover .service-inner {
+        transform: translateX(18px);
+      }
+      .service-row:hover .service-plus {
+        transform: rotate(45deg);
+        background-color: #0A0A0A;
+        color: #FFFFFF;
+      }
+    }
+
+    /* Floating cursor preview image (desktop services) */
+    #service-float-preview {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 260px;
+      height: 330px;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.84) rotate(-2deg);
+      transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      background-color: #0A0A0A;
+    }
+    #service-float-preview.visible {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1) rotate(0deg);
+    }
+
+    /* Horizontal expanding cuts gallery (desktop) */
+    @media (min-width: 768px) {
+      .cuts-accordion {
+        display: flex;
+        gap: 14px;
+        height: 520px;
+      }
+      .cut-panel {
+        flex: 1 1 0%;
+        min-width: 0;
+        position: relative;
+        overflow: hidden;
+        border-radius: 24px;
+        cursor: pointer;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        transition: flex-grow 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .cut-panel.active,
+      .cut-panel:hover {
+        flex-grow: 3;
+      }
+      .cut-panel img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .cut-panel:hover img,
+      .cut-panel.active img {
+        transform: scale(1.04);
+      }
+      .cut-panel .cut-meta {
+        opacity: 0.78;
+        transform: translateY(4px);
+        transition: opacity 0.4s ease, transform 0.4s ease;
+      }
+      .cut-panel.active .cut-meta,
+      .cut-panel:hover .cut-meta {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Mobile swipeable cuts gallery */
+    @media (max-width: 767px) {
+      .cuts-accordion {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 10px;
+        scrollbar-width: none;
+      }
+      .cuts-accordion::-webkit-scrollbar {
+        display: none;
+      }
+      .cut-panel {
+        flex: 0 0 76%;
+        height: 390px;
+        scroll-snap-align: center;
+        position: relative;
+        overflow: hidden;
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+      }
+      .cut-panel img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    /* Horizontal scroll reviews hide scrollbar */
+    .no-scrollbar {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Selectable booking pills */
+    .booking-pill {
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      background-color: #FFFFFF;
+      color: #0A0A0A;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+    .booking-pill:hover:not(:disabled) {
+      border-color: #0A0A0A;
+    }
+    .booking-pill.selected {
+      background-color: #0A0A0A;
+      color: #FFFFFF;
+      border-color: #0A0A0A;
+    }
+    .booking-pill:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      text-decoration: line-through;
+      background-color: #F4F4F4;
+    }
+
+    /* Barber card hover */
+    .barber-card {
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
+    }
+    .barber-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(0, 0, 0, 0.28);
+    }
+    .barber-card img {
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .barber-card:hover img {
+      transform: scale(1.06);
+    }
+
+
+    /* Rotating circular seal badge */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .seal-spin {
+      animation: spinSlow 18s linear infinite;
+    }
+
+    /* Elevated floating pill navbar (matches reference) */
+    .nav-floating-pill {
+      background-color: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.14);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    /* Soft elevated white rating card */
+    .rating-float-card {
+      background-color: #FFFFFF;
+      border: 1px solid rgba(0, 0, 0, 0.07);
+      box-shadow: 0 18px 42px -18px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Seamless transparent RGBA hero cutout — pixels mirrored to face left */
+    .hero-cutout-img {
+      filter: grayscale(100%) contrast(1.06);
+    }
+
+    /* Vertical scroll indicator */
+    .writing-vertical {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+    }
+
+    /* Header scrolled subtle backdrop */
+    #site-header.scrolled {
+      background-color: rgba(237, 237, 237, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom-color: rgba(0, 0, 0, 0.06);
+    }
+
+
+    /* Footer SVG MOON monochrome space effect */
+    @keyframes starTwinkleA {
+      0%, 100% { opacity: 0.2; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.18); }
+    }
+    @keyframes starTwinkleB {
+      0%, 100% { opacity: 0.85; transform: scale(1.05); }
+      50% { opacity: 0.15; transform: scale(0.78); }
+    }
+    @keyframes spaceDrift {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+      100% { transform: translateX(0px); }
+    }
+    .moon-star-a {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: starTwinkleA var(--dur, 3.6s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .moon-star-b {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: starTwinkleB var(--dur, 4.4s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .moon-space-drift {
+      animation: spaceDrift 22s ease-in-out infinite;
+    }
+
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track, .moon-star-a, .moon-star-b, .moon-space-drift, .seal-spin { animation: none; }
+      .anim-slide-1, .anim-slide-2, .anim-hero-img, .anim-fade-1, .anim-fade-2 {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .manifesto-word { opacity: 1; }
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink selection:bg-ink selection:text-white">
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 border-b border-transparent">
+    <div class="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-4 py-4 md:px-10 md:py-5">
+      <!-- Left Hours Meta (Desktop) -->
+      <div class="hidden xl:flex shrink-0 items-center text-[11px] leading-tight">
+        <div>
+          <p class="font-bold uppercase tracking-[0.08em] text-ink">Mon — Sun</p>
+          <p class="mt-0.5 font-medium text-muted">8AM — 11PM</p>
+        </div>
+      </div>
+
+      <!-- Centered Floating Pill Navbar -->
+      <div class="nav-floating-pill flex w-full max-w-[900px] items-center justify-between gap-3 rounded-full px-2.5 py-2 md:w-auto md:gap-5 md:px-3.5 md:py-2.5">
+        <!-- Logo inside pill -->
+        <a href="#top" class="flex shrink-0 items-center gap-2.5 pr-1 group" aria-label="Moon Hair Saloon Home">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-ink text-white transition-transform duration-300 group-hover:-rotate-12">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+            </svg>
+          </span>
+          <span class="flex flex-col leading-none">
+            <span class="font-display text-[17px] font-black tracking-[-0.03em] text-ink">MOON</span>
+            <span class="mt-0.5 text-[7.5px] font-bold uppercase tracking-[0.2em] text-muted">Hair Saloon</span>
+          </span>
+        </a>
+
+        <span class="hidden lg:inline-block text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">— For Men</span>
+
+        <!-- Nav Links (Desktop) -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-1">
+          <a href="#top" class="nav-pill-link rounded-full bg-ink px-4 py-2 text-[13px] font-semibold text-white transition-colors">Home</a>
+          <a href="#services" class="nav-pill-link rounded-full px-3.5 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-paper">Services</a>
+          <a href="#barbers" class="nav-pill-link rounded-full px-3.5 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-paper">Barbers</a>
+          <a href="#cuts" class="nav-pill-link rounded-full px-3.5 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-paper">Gallery</a>
+          <a href="#booking" class="nav-pill-link rounded-full px-3.5 py-2 text-[13px] font-medium text-ink transition-colors hover:bg-paper">Contact</a>
+        </nav>
+
+        <!-- Right Book a Chair Button inside pill -->
+        <div class="flex items-center gap-2">
+          <a href="#booking" class="hidden sm:inline-flex whitespace-nowrap shrink-0 items-center gap-2.5 rounded-full bg-ink py-1.5 pl-4 pr-1.5 text-[13px] font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98]">
+            <span>Book a Chair</span>
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/25">
+              <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline bg-paper text-ink md:hidden">
+            <i data-lucide="menu" class="h-4 w-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Location & Est Meta (Desktop) -->
+      <div class="hidden xl:flex shrink-0 items-center text-[11px] leading-tight text-right">
+        <div>
+          <p class="font-bold uppercase tracking-[0.08em] text-ink">Est. 2018</p>
+          <p class="mt-0.5 font-medium text-muted uppercase">Gujranwala</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden mx-4 mt-1 rounded-[24px] border hairline bg-white/95 p-4 shadow-lg backdrop-blur-md md:hidden">
+      <div class="flex flex-col gap-1.5">
+        <a href="#top" class="mobile-nav-link rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-white">Home</a>
+        <a href="#services" class="mobile-nav-link rounded-full px-4 py-2.5 text-sm font-semibold text-ink hover:bg-paper">Services</a>
+        <a href="#barbers" class="mobile-nav-link rounded-full px-4 py-2.5 text-sm font-semibold text-ink hover:bg-paper">Barbers</a>
+        <a href="#cuts" class="mobile-nav-link rounded-full px-4 py-2.5 text-sm font-semibold text-ink hover:bg-paper">Gallery</a>
+        <a href="#booking" class="mobile-nav-link rounded-full px-4 py-2.5 text-sm font-semibold text-ink hover:bg-paper">Contact</a>
+        <a href="#booking" class="mobile-nav-link mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white">
+          <span>Book a Chair</span>
+          <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO SECTION (EDITORIAL ASYMMETRIC) ===================== -->
+    <section id="hero" class="relative overflow-hidden bg-paper pt-20 sm:pt-24 md:pt-28">
+      <div class="relative mx-auto max-w-[1440px] px-3.5 sm:px-5 md:px-10">
+
+        <!-- Main Split Grid — Preserves same side-by-side layout on mobile & desktop -->
+        <div class="relative grid grid-cols-12 items-end gap-0 pt-3 min-h-[340px] sm:min-h-[430px] sm:pt-5 lg:min-h-[530px] lg:pt-6 xl:min-h-[560px]">
+
+          <!-- Soft Decorative Light-Gray Circle & Thin Hairline Arc behind Subject -->
+          <div class="pointer-events-none absolute right-[4%] top-[8%] z-0 h-[170px] w-[170px] rounded-full bg-black/[0.055] sm:h-[260px] sm:w-[260px] lg:right-[8%] lg:top-[10%] lg:h-[400px] lg:w-[400px] xl:h-[450px] xl:w-[450px]" aria-hidden="true"></div>
+          <div class="pointer-events-none absolute left-[34%] top-[24%] z-0 h-[150px] w-[150px] rounded-full border border-black/[0.08] sm:h-[230px] sm:w-[230px] lg:left-[36%] lg:top-[28%] lg:h-[360px] lg:w-[360px]" aria-hidden="true"></div>
+
+          <!-- Giant Ghosted Horizontal Watermark: MOON -->
+          <div class="pointer-events-none absolute bottom-[6%] right-[0%] z-0 select-none font-display text-[clamp(3.6rem,17vw,16rem)] font-black uppercase leading-none tracking-[-0.04em] text-black/[0.06] lg:right-[1%]" aria-hidden="true">
+            MOON
+          </div>
+
+          <!-- LEFT COLUMN: Eyebrow, Giant SHARP CUTS, Copy, CTAs, Social Proof -->
+          <div class="relative z-20 col-span-6 flex flex-col justify-center pb-4 pt-2 sm:pb-8 sm:pt-4 lg:pb-16 lg:pt-8">
+            <div class="anim-fade-1 flex items-center gap-1.5 text-[7.5px] font-semibold uppercase tracking-[0.14em] text-ink/80 sm:gap-2.5 sm:text-[10px] sm:tracking-[0.18em] lg:gap-3 lg:text-[11px] lg:tracking-[0.2em]">
+              <span class="h-px w-3 bg-ink/40 sm:w-5 lg:w-6"></span>
+              <span class="whitespace-nowrap">Moon Hair Saloon</span>
+              <span class="hidden h-px w-4 bg-ink/30 sm:inline-block"></span>
+              <span class="hidden whitespace-nowrap sm:inline-block">Just For Men</span>
+            </div>
+
+            <!-- Giant Solid Black Two-Line Headline -->
+            <h1 class="mt-2 font-display text-[clamp(2.35rem,11vw,9.2rem)] font-black uppercase leading-[0.86] tracking-[-0.045em] text-ink anim-slide-1 sm:mt-3 lg:mt-4 lg:-mr-24">
+              <span class="block">SHARP</span>
+              <span class="block">CUTS</span>
+            </h1>
+
+            <!-- Short Description -->
+            <p class="mt-2.5 max-w-[330px] text-[10px] leading-snug text-ink/75 anim-fade-1 sm:mt-4 sm:text-[13px] sm:leading-relaxed lg:mt-6 lg:text-[15px]">
+              Clean fades. Sharp lines. No fuss. Precision cuts for men who keep it simple and look sharp.
+            </p>
+
+            <!-- Action Pills -->
+            <div class="mt-3 flex flex-wrap items-center gap-1.5 anim-fade-2 sm:mt-5 sm:gap-2.5 lg:mt-7 lg:gap-3">
+              <a href="#booking" class="inline-flex items-center gap-1.5 rounded-full bg-ink px-3 py-1.5 text-[10px] font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98] sm:gap-2.5 sm:px-5 sm:py-2.5 sm:text-xs lg:gap-3 lg:px-6 lg:py-3.5 lg:text-sm">
+                <span class="whitespace-nowrap">Book a Chair</span>
+                <i data-lucide="arrow-right" class="h-3 w-3 sm:h-3.5 sm:w-3.5 lg:h-4 lg:w-4"></i>
+              </a>
+              <a href="#services" class="inline-flex items-center gap-1.5 rounded-full border border-ink/75 bg-transparent px-3 py-1.5 text-[10px] font-semibold text-ink transition-colors duration-200 hover:bg-ink hover:text-white sm:gap-2.5 sm:px-5 sm:py-2.5 sm:text-xs lg:gap-3 lg:px-6 lg:py-3.5 lg:text-sm">
+                <span class="whitespace-nowrap">View Services</span>
+                <i data-lucide="arrow-right" class="h-3 w-3 sm:h-3.5 sm:w-3.5 lg:h-4 lg:w-4"></i>
+              </a>
+            </div>
+
+            <!-- Social Proof Strip Below CTAs -->
+            <div class="mt-3.5 flex flex-wrap items-center gap-2.5 anim-fade-2 sm:mt-6 sm:gap-4 lg:mt-9 lg:gap-5">
+              <div class="flex items-center gap-2 sm:gap-3 lg:gap-3.5">
+                <div class="flex -space-x-1.5 sm:-space-x-2 lg:-space-x-2.5">
+                  <img src="images/cut-textured-crop.jpg" alt="Client" class="bw-photo h-6 w-6 rounded-full border border-paper object-cover object-top sm:h-8 sm:w-8 sm:border-2 lg:h-10 lg:w-10" />
+                  <img src="images/cut-pompadour.jpg" alt="Client" class="bw-photo h-6 w-6 rounded-full border border-paper object-cover object-top sm:h-8 sm:w-8 sm:border-2 lg:h-10 lg:w-10" />
+                  <img src="images/cut-beard-sculpt.jpg" alt="Client" class="bw-photo h-6 w-6 rounded-full border border-paper object-cover object-top sm:h-8 sm:w-8 sm:border-2 lg:h-10 lg:w-10" />
+                  <img src="images/cut-classic-taper.jpg" alt="Client" class="bw-photo hidden h-8 w-8 rounded-full border-2 border-paper object-cover object-top sm:block lg:h-10 lg:w-10" />
+                  <img src="images/cut-buzz-cut.jpg" alt="Client" class="bw-photo hidden h-8 w-8 rounded-full border-2 border-paper object-cover object-top sm:block lg:h-10 lg:w-10" />
+                </div>
+                <div>
+                  <p class="font-display text-xs font-extrabold leading-none text-ink sm:text-base lg:text-lg">2.4k+</p>
+                  <p class="mt-0.5 text-[8.5px] font-medium text-muted sm:text-[10px] lg:text-[11px]">clients cut monthly</p>
+                </div>
+              </div>
+
+              <div class="hidden h-9 w-px bg-black/15 sm:block"></div>
+
+              <div class="hidden items-center gap-3 text-[10px] font-bold uppercase tracking-[0.16em] text-ink/75 sm:flex">
+                <div class="leading-[1.45]">
+                  <p>Fade <span class="text-muted">•</span></p>
+                  <p>Beard <span class="text-muted">•</span></p>
+                  <p>Shave</p>
+                </div>
+                <span class="text-base font-light text-muted">+</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Frameless Cutout Portrait (Facing Left), Rating Card, Rotating Seal Badge, Scroll Indicator -->
+          <div class="relative z-10 col-span-6 flex items-end justify-end pt-20 sm:pt-14 lg:pt-0">
+
+            <!-- Main Seamless Side-Profile Portrait (Facing Left via scaleX(-1)) -->
+            <div id="hero-parallax-wrap" class="relative z-10 -mr-2 w-full max-w-[215px] sm:mr-2 sm:max-w-[315px] lg:mr-12 lg:max-w-[445px] xl:mr-16 xl:max-w-[475px]">
+              <img
+                src="images/hero.png"
+                alt="Side-profile portrait of a man with a razor-sharp skin fade facing left at Moon Hair Saloon"
+                class="hero-cutout-img anim-hero-img block w-full object-contain object-bottom"
+              />
+
+              <!-- Rotating Black Circular Seal Badge overlapping lower-right chest -->
+              <div class="absolute bottom-[8%] right-[4%] z-20 flex h-14 w-14 items-center justify-center rounded-full bg-ink text-white shadow-lg sm:bottom-[10%] sm:right-[0%] sm:h-24 sm:w-24 lg:bottom-[14%] lg:h-[118px] lg:w-[118px]">
+                <svg viewBox="0 0 120 120" class="seal-spin absolute inset-0 h-full w-full" aria-hidden="true">
+                  <defs>
+                    <path id="moonSealPath" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+                  </defs>
+                  <text fill="#FFFFFF" font-size="9.2" font-weight="700" letter-spacing="2.3">
+                    <textPath href="#moonSealPath" startOffset="0%">MOON HAIR SALOON • JUST FOR MEN • </textPath>
+                  </text>
+                </svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 sm:h-5 sm:w-5 lg:h-[26px] lg:w-[26px]" aria-hidden="true">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Floating White Rating Card (Top-Right, visible on mobile too!) -->
+            <div class="rating-float-card anim-fade-2 absolute right-0 top-0 z-30 w-[104px] rounded-[14px] px-2.5 py-2 sm:w-[160px] sm:rounded-[20px] sm:p-3.5 lg:-right-5 lg:top-2 lg:w-[205px] lg:rounded-[22px] lg:p-4">
+              <div class="flex items-center gap-0.5 text-ink" aria-label="4.9 out of 5 stars">
+                <i data-lucide="star" class="h-2.5 w-2.5 fill-ink text-ink lg:h-3.5 lg:w-3.5"></i>
+                <i data-lucide="star" class="h-2.5 w-2.5 fill-ink text-ink lg:h-3.5 lg:w-3.5"></i>
+                <i data-lucide="star" class="h-2.5 w-2.5 fill-ink text-ink lg:h-3.5 lg:w-3.5"></i>
+                <i data-lucide="star" class="h-2.5 w-2.5 fill-ink text-ink lg:h-3.5 lg:w-3.5"></i>
+                <i data-lucide="star" class="h-2.5 w-2.5 fill-ink text-ink lg:h-3.5 lg:w-3.5"></i>
+              </div>
+              <div class="mt-1 font-display text-[22px] font-black leading-none tracking-[-0.03em] text-ink sm:mt-1.5 sm:text-[34px] lg:mt-2 lg:text-[44px]">4.9</div>
+              <p class="mt-0.5 text-[7.5px] font-medium text-muted sm:mt-1 sm:text-[10px] lg:mt-1.5 lg:text-[11px]">Rated by 850+ clients</p>
+              <div class="mt-1.5 flex items-center justify-between gap-1 border-t hairline pt-1.5 sm:mt-3 sm:gap-2 sm:pt-2.5 lg:mt-4 lg:pt-3">
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                  <div class="hidden -space-x-2 sm:flex">
+                    <img src="images/cut-textured-crop.jpg" alt="Reviewer" class="bw-photo h-5 w-5 rounded-full border border-white object-cover object-top lg:h-6 lg:w-6" />
+                    <img src="images/cut-pompadour.jpg" alt="Reviewer" class="bw-photo h-5 w-5 rounded-full border border-white object-cover object-top lg:h-6 lg:w-6" />
+                    <img src="images/cut-beard-sculpt.jpg" alt="Reviewer" class="bw-photo h-5 w-5 rounded-full border border-white object-cover object-top lg:h-6 lg:w-6" />
+                  </div>
+                  <span class="text-[8px] font-semibold leading-tight text-ink sm:text-[9px] lg:text-[10px]">Google<br /><span class="font-normal text-muted">Reviews</span></span>
+                </div>
+                <span class="inline-flex h-4 w-4 items-center justify-center rounded-full border hairline bg-paper font-display text-[8px] font-black text-ink sm:h-5 sm:w-5 sm:text-[10px] lg:h-6 lg:w-6 lg:text-[11px]">G</span>
+              </div>
+            </div>
+
+            <!-- Vertical SCROLL Indicator on Far Right -->
+            <a href="#services" class="absolute right-0 top-[56%] z-20 hidden flex-col items-center gap-3 text-[10px] font-bold uppercase tracking-[0.22em] text-ink/70 transition-colors hover:text-ink lg:flex" aria-label="Scroll to services">
+              <span class="writing-vertical">Scroll →</span>
+              <span class="h-12 w-px bg-black/25"></span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Integrated Bottom Service Strip (2x2 compact on mobile, 4-col on desktop) -->
+        <div class="relative z-30 grid grid-cols-2 border-t border-black/10 lg:grid-cols-4">
+          <button type="button" data-quick-service="skin-fade" class="quick-strip-btn group flex items-center gap-2.5 border-b border-r border-black/10 px-2 py-4 text-left transition-colors hover:bg-black/[0.03] sm:gap-4 sm:px-4 sm:py-5 lg:border-b-0 lg:border-r-0 lg:py-6">
+            <i data-lucide="scissors" class="h-5 w-5 shrink-0 stroke-[1.35] text-ink transition-transform duration-300 group-hover:rotate-12 sm:h-7 sm:w-7"></i>
+            <div>
+              <p class="text-[12px] font-bold text-ink sm:text-[14px]">Skin Fade</p>
+              <p class="text-[10px] text-muted sm:text-[11px]">50 min</p>
+            </div>
+          </button>
+
+          <button type="button" data-quick-service="beard-sculpt" class="quick-strip-btn group flex items-center gap-2.5 border-b border-black/10 px-3 py-4 text-left transition-colors hover:bg-black/[0.03] sm:gap-4 sm:px-6 sm:py-5 lg:border-b-0 lg:border-l lg:py-6">
+            <i data-lucide="sparkles" class="h-5 w-5 shrink-0 stroke-[1.35] text-ink transition-transform duration-300 group-hover:scale-110 sm:h-7 sm:w-7"></i>
+            <div>
+              <p class="text-[12px] font-bold text-ink sm:text-[14px]">Beard Sculpt</p>
+              <p class="text-[10px] text-muted sm:text-[11px]">30 min</p>
+            </div>
+          </button>
+
+          <button type="button" data-quick-service="hot-towel-shave" class="quick-strip-btn group flex items-center gap-2.5 border-r border-black/10 px-2 py-4 text-left transition-colors hover:bg-black/[0.03] sm:gap-4 sm:px-4 sm:py-5 lg:border-l lg:border-r-0 lg:px-6 lg:py-6">
+            <i data-lucide="flame" class="h-5 w-5 shrink-0 stroke-[1.35] text-ink transition-transform duration-300 group-hover:scale-110 sm:h-7 sm:w-7"></i>
+            <div>
+              <p class="text-[12px] font-bold text-ink sm:text-[14px]">Hot Towel Shave</p>
+              <p class="text-[10px] text-muted sm:text-[11px]">35 min</p>
+            </div>
+          </button>
+
+          <a href="#booking" class="group flex items-center justify-between gap-2 px-3 py-4 transition-colors hover:bg-black/[0.03] sm:gap-4 sm:px-6 sm:py-5 lg:border-l lg:py-6">
+            <div>
+              <p class="text-[12px] font-bold text-ink sm:text-[14px]">Walk-ins Welcome</p>
+              <p class="text-[10px] text-muted sm:text-[12px]">Mon — Sun · 8 AM – 11 PM</p>
+            </div>
+            <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-black/25 text-ink transition-all duration-200 group-hover:bg-ink group-hover:text-white sm:h-10 sm:w-10">
+              <i data-lucide="arrow-right" class="h-3.5 w-3.5 sm:h-4 sm:w-4"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARQUEE STRIP ===================== -->
+    <div class="relative z-30 -mx-2 my-0 overflow-hidden bg-ink py-5 text-white md:py-6" style="transform: rotate(-1deg) scale(1.02);">
+      <div class="marquee-wrap overflow-hidden">
+        <div class="marquee-track font-display text-xl font-extrabold uppercase tracking-[0.04em] md:text-3xl">
+          <span class="px-4">Skin Fade</span><span class="text-white/40">•</span>
+          <span class="px-4">Beard Sculpt</span><span class="text-white/40">•</span>
+          <span class="px-4">Hot Towel Shave</span><span class="text-white/40">•</span>
+          <span class="px-4">Signature Cut</span><span class="text-white/40">•</span>
+          <span class="px-4">Skin Fade</span><span class="text-white/40">•</span>
+          <span class="px-4">Beard Sculpt</span><span class="text-white/40">•</span>
+          <span class="px-4">Hot Towel Shave</span><span class="text-white/40">•</span>
+          <span class="px-4">Signature Cut</span><span class="text-white/40">•</span>
+          <!-- Duplicate for seamless infinite loop -->
+          <span class="px-4">Skin Fade</span><span class="text-white/40">•</span>
+          <span class="px-4">Beard Sculpt</span><span class="text-white/40">•</span>
+          <span class="px-4">Hot Towel Shave</span><span class="text-white/40">•</span>
+          <span class="px-4">Signature Cut</span><span class="text-white/40">•</span>
+          <span class="px-4">Skin Fade</span><span class="text-white/40">•</span>
+          <span class="px-4">Beard Sculpt</span><span class="text-white/40">•</span>
+          <span class="px-4">Hot Towel Shave</span><span class="text-white/40">•</span>
+          <span class="px-4">Signature Cut</span><span class="text-white/40">•</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== MANIFESTO SECTION (DARK) ===================== -->
+    <section id="manifesto" class="relative -mt-6 bg-ink pt-28 pb-24 text-white md:pt-36 md:pb-32">
+      <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+        <div class="flex items-center gap-3 reveal">
+          <span class="h-px w-8 bg-white/40"></span>
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-white/60">Our Philosophy</p>
+        </div>
+
+        <!-- Word-by-word scroll reveal headline -->
+        <p id="manifesto-text" class="mt-8 max-w-5xl font-display text-[clamp(2.2rem,6vw,5.4rem)] font-extrabold leading-[1.04] tracking-[-0.03em] text-white md:mt-10">
+          A haircut is never just a haircut. It is confidence, carved with precision.
+        </p>
+
+        <!-- Stats Row with Count-Up -->
+        <div class="mt-16 grid grid-cols-1 gap-8 border-t hairline-dark pt-12 text-center sm:grid-cols-3 sm:text-left md:mt-24 md:pt-16">
+          <div class="reveal">
+            <div class="font-display text-[clamp(3rem,6vw,5rem)] font-black leading-none tracking-[-0.03em] text-white">
+              <span class="stat-count" data-target="12" data-suffix="K+">0K+</span>
+            </div>
+            <p class="mt-3 text-sm font-medium uppercase tracking-[0.14em] text-white/55">Happy Clients</p>
+          </div>
+          <div class="reveal" style="transition-delay: 0.1s;">
+            <div class="font-display text-[clamp(3rem,6vw,5rem)] font-black leading-none tracking-[-0.03em] text-white">
+              <span class="stat-count" data-target="8" data-suffix="+">0+</span>
+            </div>
+            <p class="mt-3 text-sm font-medium uppercase tracking-[0.14em] text-white/55">Years</p>
+          </div>
+          <div class="reveal" style="transition-delay: 0.2s;">
+            <div class="font-display text-[clamp(3rem,6vw,5rem)] font-black leading-none tracking-[-0.03em] text-white">
+              <span class="stat-count" data-target="4.9" data-decimals="1" data-suffix="">0.0</span>
+            </div>
+            <p class="mt-3 text-sm font-medium uppercase tracking-[0.14em] text-white/55">Rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES & PRICES (LIGHT) ===================== -->
+    <section id="services" class="relative bg-paper py-24 md:py-32">
+      <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end reveal">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-muted">What We Do</p>
+            <h2 class="mt-3 font-display text-[clamp(2.6rem,7vw,6.2rem)] font-black uppercase leading-[0.92] tracking-[-0.03em] text-ink">
+              Our Services
+            </h2>
+          </div>
+          <p class="max-w-xs text-sm text-muted md:text-right">
+            Select any service below to jump straight into booking with your cut pre-selected.
+          </p>
+        </div>
+
+        <!-- Interactive Service List -->
+        <div id="services-list" class="mt-14 border-t hairline md:mt-20">
+          <!-- Populated dynamically by JS for single source of truth -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Cursor Preview (Desktop Only) -->
+    <div id="service-float-preview" aria-hidden="true">
+      <img id="service-float-img" src="" alt="" class="bw-photo h-full w-full object-cover" />
+    </div>
+
+    <!-- ===================== THE CUTS GALLERY (DARK) ===================== -->
+    <section id="cuts" class="bg-ink py-24 text-white md:py-32">
+      <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end reveal">
+          <h2 class="font-display text-outline-light text-[clamp(3.4rem,10.5vw,8.75rem)] font-black uppercase leading-[0.88] tracking-[-0.03em]">
+            The Cuts
+          </h2>
+          <p class="max-w-xs text-sm text-white/60 md:text-right">
+            <span class="hidden md:inline">Hover any frame to inspect the craft up close.</span>
+            <span class="md:hidden">Swipe horizontally to explore all six signature styles.</span>
+          </p>
+        </div>
+
+        <!-- Expanding Horizontal Gallery (Desktop) / Swipeable Carousel (Mobile) -->
+        <div id="cuts-gallery" class="cuts-accordion mt-12 md:mt-16">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BARBERS SECTION (LIGHT) ===================== -->
+    <section id="barbers" class="bg-paper py-24 md:py-32">
+      <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end reveal">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-muted">The Craft</p>
+            <h2 class="mt-3 font-display text-[clamp(2.5rem,7vw,6rem)] font-black uppercase leading-[0.92] tracking-[-0.03em] text-ink">
+              Meet Your Barbers
+            </h2>
+          </div>
+          <p class="max-w-sm text-sm text-muted md:text-right">
+            Three specialists dedicated exclusively to men's grooming, sharp blends, and clean razor work.
+          </p>
+        </div>
+
+        <div id="barbers-grid" class="mt-14 grid grid-cols-1 gap-6 md:mt-16 md:grid-cols-3">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS SECTION (LIGHT) ===================== -->
+    <section id="reviews" class="border-t hairline bg-paper py-24 md:py-32">
+      <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end reveal">
+          <div class="max-w-4xl">
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-muted">Verified Feedback</p>
+            <h2 class="mt-3 font-display text-[clamp(2.2rem,5.5vw,4.8rem)] font-black uppercase leading-[0.95] tracking-[-0.03em] text-ink">
+              Trusted by Thousands of Loyal Regulars
+            </h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="reviews-prev" type="button" aria-label="Scroll reviews left" class="inline-flex h-12 w-12 items-center justify-center rounded-full border hairline bg-white text-ink transition-colors hover:bg-ink hover:text-white">
+              <i data-lucide="arrow-left" class="h-5 w-5"></i>
+            </button>
+            <button id="reviews-next" type="button" aria-label="Scroll reviews right" class="inline-flex h-12 w-12 items-center justify-center rounded-full border hairline bg-white text-ink transition-colors hover:bg-ink hover:text-white">
+              <i data-lucide="arrow-right" class="h-5 w-5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrolling Review Track -->
+      <div id="reviews-track" class="no-scrollbar mt-12 flex gap-5 overflow-x-auto scroll-smooth px-5 pb-4 md:mt-14 md:px-10" style="scroll-snap-type: x proximity;">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- ===================== BOOKING SECTION (LIGHT) ===================== -->
+    <section id="booking" class="border-t hairline bg-paper py-24 md:py-32">
+      <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+        <div class="reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-muted">Reserve Your Spot</p>
+          <h2 class="mt-3 font-display text-[clamp(2.8rem,8.5vw,7.4rem)] font-black uppercase leading-[0.9] tracking-[-0.03em] text-ink">
+            Book Your Chair
+          </h2>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 gap-8 lg:mt-16 lg:grid-cols-12 lg:items-stretch">
+          <!-- Left: Barber Chair Architectural Photo -->
+          <div class="relative overflow-hidden rounded-[24px] border hairline bg-ink lg:col-span-5 reveal">
+            <img
+              src="images/barber-chair.jpg"
+              alt="Minimalist matte-black leather barber chair inside Moon Hair Saloon Gujranwala"
+              class="bw-photo h-full min-h-[340px] w-full object-cover"
+            />
+            <div class="absolute inset-x-4 bottom-4 rounded-[20px] border border-white/15 bg-ink/85 p-5 text-white backdrop-blur-md">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/60">Walk-Ins Welcome</p>
+                  <p class="mt-1 font-display text-lg font-bold tracking-[-0.01em]">Aroop Rd, Trigri, Gujranwala</p>
+                  <p class="mt-0.5 text-xs text-white/65">Mon–Sun · 8:00 AM – 11:00 PM · 52250</p>
+                </div>
+                <a
+                  href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x391f292750c34413:0x9f2a0923e3ced0cf?entry=gemini&utm_source=gemini&utm_campaign=gem-default"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Moon Hair Saloon on Google Maps"
+                  class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-ink transition-transform duration-200 hover:scale-105"
+                >
+                  <i data-lucide="map-pin" class="h-4 w-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 4-Step White Booking Card -->
+          <div class="rounded-[24px] border hairline bg-white p-6 sm:p-8 md:p-10 lg:col-span-7 reveal">
+            <form id="booking-form" novalidate class="space-y-8">
+              <!-- Step 1: Service -->
+              <div>
+                <div class="mb-3 flex items-center justify-between">
+                  <label class="font-display text-sm font-extrabold uppercase tracking-[0.08em] text-ink">
+                    <span class="mr-2 text-muted">01</span>Choose Service
+                  </label>
+                </div>
+                <div id="booking-services" class="flex flex-wrap gap-2.5"></div>
+              </div>
+
+              <!-- Step 2: Barber -->
+              <div>
+                <div class="mb-3">
+                  <label class="font-display text-sm font-extrabold uppercase tracking-[0.08em] text-ink">
+                    <span class="mr-2 text-muted">02</span>Choose Barber
+                  </label>
+                </div>
+                <div id="booking-barbers" class="flex flex-wrap gap-2.5"></div>
+              </div>
+
+              <!-- Step 3: Date -->
+              <div>
+                <div class="mb-3">
+                  <label class="font-display text-sm font-extrabold uppercase tracking-[0.08em] text-ink">
+                    <span class="mr-2 text-muted">03</span>Choose Date
+                  </label>
+                </div>
+                <div id="booking-dates" class="grid grid-cols-4 gap-2 sm:grid-cols-7"></div>
+              </div>
+
+              <!-- Step 4: Time -->
+              <div>
+                <div class="mb-3 flex items-center justify-between">
+                  <label class="font-display text-sm font-extrabold uppercase tracking-[0.08em] text-ink">
+                    <span class="mr-2 text-muted">04</span>Choose Time
+                  </label>
+                  <span class="text-[11px] font-medium text-muted">Strikethrough = Booked</span>
+                </div>
+                <div id="booking-times" class="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5"></div>
+              </div>
+
+              <!-- Name & Phone -->
+              <div class="grid grid-cols-1 gap-4 border-t hairline pt-6 sm:grid-cols-2">
+                <div>
+                  <label for="client-name" class="mb-1.5 block text-xs font-semibold uppercase tracking-[0.12em] text-muted">Your Name</label>
+                  <input
+                    id="client-name"
+                    type="text"
+                    required
+                    placeholder="e.g. Hamza Tariq"
+                    class="w-full rounded-full border hairline bg-paper/50 px-5 py-3 text-sm font-medium text-ink placeholder:text-muted/70 focus:border-ink focus:bg-white focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label for="client-phone" class="mb-1.5 block text-xs font-semibold uppercase tracking-[0.12em] text-muted">Phone Number</label>
+                  <input
+                    id="client-phone"
+                    type="tel"
+                    required
+                    placeholder="e.g. 0300 1234567"
+                    class="w-full rounded-full border hairline bg-paper/50 px-5 py-3 text-sm font-medium text-ink placeholder:text-muted/70 focus:border-ink focus:bg-white focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <!-- Live Error Message -->
+              <p id="booking-error" class="hidden rounded-2xl border border-ink bg-paper px-4 py-2.5 text-xs font-semibold text-ink"></p>
+
+              <!-- Live Summary Line -->
+              <div class="rounded-[20px] border hairline bg-paper px-5 py-4">
+                <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-muted">Booking Summary</p>
+                <p id="booking-summary" class="mt-1 text-sm font-semibold text-ink md:text-[15px]">
+                  Select your service, barber, date, and time.
+                </p>
+              </div>
+
+              <!-- Submit -->
+              <button
+                type="submit"
+                class="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-ink px-7 py-4 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.01] active:scale-[0.99]"
+              >
+                <i data-lucide="message-circle" class="h-4 w-4"></i>
+                <span>Confirm on WhatsApp</span>
+                <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER (DARK) ===================== -->
+  <footer class="overflow-hidden bg-ink pt-20 text-white md:pt-24">
+    <div class="mx-auto max-w-[1440px] px-5 md:px-10">
+      <div class="grid grid-cols-1 gap-10 border-b hairline-dark pb-16 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <span class="flex items-center gap-2 font-display text-2xl font-black tracking-[-0.03em]">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+            </svg>
+            MOON
+          </span>
+          <p class="mt-3 max-w-xs text-sm leading-relaxed text-white/60">
+            Men-only precision barbershop in Gujranwala. Built for sharp fades, disciplined beard work, and zero shortcuts.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/45">Location</p>
+          <p class="mt-3 text-sm leading-relaxed text-white/85">
+            Aroop Rd, Trigri, 52250<br />
+            Gujranwala, Punjab<br />
+            Pakistan
+          </p>
+          <a
+            href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x391f292750c34413:0x9f2a0923e3ced0cf?entry=gemini&utm_source=gemini&utm_campaign=gem-default"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-3 inline-flex items-center gap-1.5 rounded-full border hairline-dark px-4 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-white hover:text-ink"
+          >
+            <i data-lucide="map-pin" class="h-3.5 w-3.5"></i>
+            <span>Open in Maps</span>
+            <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+          </a>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/45">Hours &amp; Contact</p>
+          <p class="mt-3 text-sm text-white/85">Mon–Sun · 8:00 AM – 11:00 PM</p>
+          <a href="tel:+923246484971" class="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-white hover:underline">
+            <i data-lucide="phone" class="h-3.5 w-3.5"></i>
+            +92 324 6484971
+          </a>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/45">Social</p>
+          <a
+            href="https://instagram.com/moonhairsaloon.grw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-3 inline-flex items-center gap-2 rounded-full border hairline-dark px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white hover:text-ink"
+          >
+            <i data-lucide="instagram" class="h-4 w-4"></i>
+            @moonhairsaloon.grw
+          </a>
+        </div>
+      </div>
+
+      <!-- Giant Full-Width MOON SVG with Monochrome Space Effect Inside Letters -->
+      <div class="select-none pt-10 pb-6 text-center" aria-hidden="true">
+        <svg viewBox="0 0 1200 320" class="mx-auto block h-auto w-full overflow-visible" role="img" aria-label="MOON">
+          <defs>
+            <clipPath id="moonFooterClip">
+              <text
+                x="600"
+                y="265"
+                text-anchor="middle"
+                font-family="Archivo, Inter, sans-serif"
+                font-size="338"
+                font-weight="900"
+                letter-spacing="-14"
+              >MOON</text>
+            </clipPath>
+            <radialGradient id="nebulaGlow1" cx="24%" cy="48%" r="36%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24" />
+              <stop offset="55%" stop-color="#8A8A8A" stop-opacity="0.08" />
+              <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="nebulaGlow2" cx="62%" cy="38%" r="34%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20" />
+              <stop offset="50%" stop-color="#7A7A7A" stop-opacity="0.09" />
+              <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="nebulaGlow3" cx="84%" cy="68%" r="30%">
+              <stop offset="0%" stop-color="#D4D4D4" stop-opacity="0.18" />
+              <stop offset="60%" stop-color="#525252" stop-opacity="0.06" />
+              <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- Clipped Space Scene Inside MOON Letters -->
+          <g clip-path="url(#moonFooterClip)">
+            <rect x="-40" y="0" width="1280" height="320" fill="#050505" />
+            <g class="moon-space-drift">
+              <rect x="-40" y="0" width="1320" height="320" fill="url(#nebulaGlow1)" />
+              <rect x="-40" y="0" width="1320" height="320" fill="url(#nebulaGlow2)" />
+              <rect x="-40" y="0" width="1320" height="320" fill="url(#nebulaGlow3)" />
+              <ellipse cx="420" cy="180" rx="220" ry="62" transform="rotate(-12 420 180)" fill="#FFFFFF" fill-opacity="0.045" />
+              <ellipse cx="810" cy="120" rx="240" ry="52" transform="rotate(9 810 120)" fill="#FFFFFF" fill-opacity="0.04" />
+            </g>
+            <!-- Procedurally populated monochrome starfield -->
+            <g id="moon-svg-stars"></g>
+          </g>
+
+          <!-- Crisp Thin White Outline on Top -->
+          <text
+            x="600"
+            y="265"
+            text-anchor="middle"
+            fill="none"
+            stroke="rgba(255,255,255,0.42)"
+            stroke-width="2"
+            font-family="Archivo, Inter, sans-serif"
+            font-size="338"
+            font-weight="900"
+            letter-spacing="-14"
+          >MOON</text>
+        </svg>
+      </div>
+
+      <div class="flex flex-col items-center justify-between gap-3 border-t hairline-dark py-6 text-xs text-white/50 sm:flex-row">
+        <p>© 2026 Moon Hair Saloon</p>
+        <p>Men Only · Gujranwala, Pakistan</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== IN-PAGE CONFIRMATION MODAL ===================== -->
+  <div id="whatsapp-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-ink/70 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-[24px] border hairline bg-white p-7 text-ink">
+      <div class="flex items-center justify-between">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-ink text-white">
+          <i data-lucide="check" class="h-5 w-5"></i>
+        </span>
+        <button id="modal-close" type="button" aria-label="Close modal" class="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline text-ink hover:bg-paper">
+          <i data-lucide="x" class="h-4 w-4"></i>
+        </button>
+      </div>
+      <h3 class="mt-5 font-display text-2xl font-black uppercase tracking-[-0.02em]">Ready on WhatsApp</h3>
+      <p id="modal-message-preview" class="mt-3 rounded-[16px] border hairline bg-paper p-4 text-xs leading-relaxed text-ink whitespace-pre-line"></p>
+      <div class="mt-5 flex flex-col gap-2.5 sm:flex-row">
+        <a id="modal-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white">
+          <span>Open WhatsApp</span>
+          <i data-lucide="external-link" class="h-4 w-4"></i>
+        </a>
+        <button id="modal-copy-btn" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border hairline bg-white px-5 py-3 text-sm font-semibold text-ink hover:bg-paper">
+          <i data-lucide="copy" class="h-4 w-4"></i>
+          <span>Copy</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script>
+    // ---------- Data Inventory ----------
+    const SERVICES = [
+      {
+        id: 'signature-cut',
+        num: '01',
+        name: 'Signature Cut',
+        duration: '45 min',
+        image: 'images/cut-classic-taper.jpg'
+      },
+      {
+        id: 'skin-fade',
+        num: '02',
+        name: 'Skin Fade',
+        duration: '50 min',
+        image: 'images/cut-skin-fade.jpg'
+      },
+      {
+        id: 'beard-sculpt',
+        num: '03',
+        name: 'Beard Sculpt',
+        duration: '30 min',
+        image: 'images/cut-beard-sculpt.jpg'
+      },
+      {
+        id: 'hot-towel-shave',
+        num: '04',
+        name: 'Hot Towel Shave',
+        duration: '35 min',
+        image: 'images/service-shave.jpg'
+      },
+      {
+        id: 'full-moon',
+        num: '05',
+        name: 'The Full Moon',
+        subtitle: 'Cut + Beard + Facial',
+        duration: '90 min',
+        image: 'images/barber-chair.jpg'
+      }
+    ];
+
+    const CUTS = [
+      { label: 'Skin Fade', tag: '01', image: 'images/cut-skin-fade.jpg' },
+      { label: 'Textured Crop', tag: '02', image: 'images/cut-textured-crop.jpg' },
+      { label: 'Buzz Cut', tag: '03', image: 'images/cut-buzz-cut.jpg' },
+      { label: 'Pompadour', tag: '04', image: 'images/cut-pompadour.jpg' },
+      { label: 'Beard Sculpt', tag: '05', image: 'images/cut-beard-sculpt.jpg' },
+      { label: 'Classic Taper', tag: '06', image: 'images/cut-classic-taper.jpg' }
+    ];
+
+    const BARBERS = [
+      {
+        id: 'Ahmed',
+        name: 'Ahmed Raza',
+        role: 'Master Barber · Skin Fades',
+        rating: '4.9',
+        exp: '8 yrs exp.',
+        image: 'images/barber-ahmed.jpg'
+      },
+      {
+        id: 'Bilal',
+        name: 'Bilal Khan',
+        role: 'Senior Stylist · Crops & Scissor Work',
+        rating: '4.9',
+        exp: '6 yrs exp.',
+        image: 'images/barber-bilal.jpg'
+      },
+      {
+        id: 'Usman',
+        name: 'Usman Butt',
+        role: 'Specialist · Beard Sculpt & Hot Towel',
+        rating: '4.8',
+        exp: '9 yrs exp.',
+        image: 'images/barber-usman.jpg'
+      }
+    ];
+
+    const REVIEWS = [
+      { name: 'Hamza Tariq', service: 'Skin Fade', quote: 'Cleanest zero fade in Gujranwala. No rushing, crisp lineup, and the shop actually feels calm and modern.' },
+      { name: 'Zain Malik', service: 'The Full Moon', quote: 'Booked The Full Moon before my cousin’s wedding. Came out looking ten times sharper. Worth every visit.' },
+      { name: 'Saad Cheema', service: 'Beard Sculpt', quote: 'Usman knows beard geometry better than anyone on Aroop Rd. Sharp cheek lines without making it look unnatural.' },
+      { name: 'Fahad Warraich', service: 'Hot Towel Shave', quote: 'Zero irritation, proper steam towel routine, and straight razor precision. I refuse to go anywhere else now.' },
+      { name: 'Umar Dar', service: 'Signature Cut', quote: 'Love that I can reserve my exact time on WhatsApp and walk right into the chair with zero waiting.' },
+      { name: 'Daniyal Gujjar', service: 'Skin Fade', quote: 'Been coming to Ahmed for two years straight. Consistency is unmatched — every single blend holds up for weeks.' }
+    ];
+
+    const TIME_SLOTS = [
+      '8:00 AM', '9:00 AM', '10:00 AM', '11:00 AM', '12:00 PM',
+      '1:00 PM', '2:00 PM', '3:00 PM', '4:00 PM', '5:00 PM',
+      '6:00 PM', '7:00 PM', '8:00 PM', '9:00 PM', '10:00 PM', '11:00 PM'
+    ];
+
+    const BARBER_OPTIONS = ['Any', 'Ahmed', 'Bilal', 'Usman'];
+
+    // Generate next 7 days
+    function getNext7Days() {
+      const days = [];
+      const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const now = new Date();
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(now);
+        d.setDate(now.getDate() + i);
+        days.push({
+          key: d.toISOString().slice(0, 10),
+          weekday: i === 0 ? 'Today' : dayNames[d.getDay()],
+          dayNum: d.getDate(),
+          month: monthNames[d.getMonth()],
+          fullLabel: `${dayNames[d.getDay()]}, ${d.getDate()} ${monthNames[d.getMonth()]}`
+        });
+      }
+      return days;
+    }
+
+    const DATES = getNext7Days();
+
+    // Deterministic booked slots based on date index + barber
+    function getBookedSlots(dateKey, barberId) {
+      const seed = (dateKey + barberId).split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+      const booked = new Set();
+      if (seed % 2 === 0) {
+        booked.add('12:00 PM');
+        booked.add('5:00 PM');
+        booked.add('8:00 PM');
+      } else {
+        booked.add('1:00 PM');
+        booked.add('6:00 PM');
+        booked.add('9:00 PM');
+      }
+      return booked;
+    }
+
+    // ---------- Booking State ----------
+    const state = {
+      serviceId: SERVICES[1].id, // Default: Skin Fade
+      barber: 'Any',
+      dateKey: DATES[0].key,
+      time: '4:00 PM'
+    };
+
+    // Ensure initial time isn't booked
+    (function ensureValidTime() {
+      const booked = getBookedSlots(state.dateKey, state.barber);
+      if (booked.has(state.time)) {
+        state.time = TIME_SLOTS.find(t => !booked.has(t)) || TIME_SLOTS[0];
+      }
+    })();
+
+    // ---------- Render Services List ----------
+    function renderServices() {
+      const list = document.getElementById('services-list');
+      list.innerHTML = SERVICES.map((s) => `
+        <button
+          type="button"
+          data-service-id="${s.id}"
+          data-service-img="${s.image}"
+          class="service-row group flex w-full cursor-pointer items-center justify-between gap-4 border-b hairline py-7 text-left md:py-9 focus:outline-none"
+        >
+          <div class="service-inner flex flex-1 items-center gap-4 md:gap-8">
+            <span class="font-display text-xs font-bold tracking-[0.14em] text-muted md:text-sm">${s.num}</span>
+            <!-- Mobile thumbnail -->
+            <img
+              src="${s.image}"
+              alt="${s.name}"
+              class="bw-photo h-14 w-14 shrink-0 rounded-[14px] border hairline object-cover lg:hidden"
+            />
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <h3 class="font-display text-[clamp(1.35rem,3.8vw,3.4rem)] font-black uppercase leading-none tracking-[-0.03em] text-ink">
+                  ${s.name}
+                </h3>
+                ${s.subtitle ? `<span class="text-xs font-medium uppercase tracking-[0.12em] text-muted">(${s.subtitle})</span>` : ''}
+              </div>
+              <p class="mt-1.5 text-xs font-medium text-muted md:hidden">${s.duration}</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-5 md:gap-10">
+            <span class="hidden text-sm font-medium text-muted md:inline-block">${s.duration}</span>
+            <span class="service-plus inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border hairline bg-white text-ink md:h-12 md:w-12">
+              <i data-lucide="plus" class="h-5 w-5"></i>
+            </span>
+          </div>
+        </button>
+      `).join('');
+
+      // Click to select service & jump to booking
+      list.querySelectorAll('.service-row').forEach((row) => {
+        row.addEventListener('click', () => {
+          state.serviceId = row.dataset.serviceId;
+          renderBookingControls();
+          document.getElementById('booking').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      // Desktop cursor-following preview image with smooth lerp
+      const floatBox = document.getElementById('service-float-preview');
+      const floatImg = document.getElementById('service-float-img');
+      let mouseX = 0, mouseY = 0, curX = 0, curY = 0, rafId = null, isHovering = false;
+
+      function animateFloat() {
+        curX += (mouseX - curX) * 0.14;
+        curY += (mouseY - curY) * 0.14;
+        floatBox.style.left = `${curX}px`;
+        floatBox.style.top = `${curY}px`;
+        if (isHovering || Math.abs(mouseX - curX) > 0.5 || Math.abs(mouseY - curY) > 0.5) {
+          rafId = requestAnimationFrame(animateFloat);
+        } else {
+          rafId = null;
+        }
+      }
+
+      list.addEventListener('mousemove', (e) => {
+        if (window.innerWidth < 1024) return;
+        mouseX = e.clientX + 26;
+        mouseY = e.clientY - 20;
+        if (!rafId) rafId = requestAnimationFrame(animateFloat);
+      });
+
+      list.querySelectorAll('.service-row').forEach((row) => {
+        row.addEventListener('mouseenter', (e) => {
+          if (window.innerWidth < 1024) return;
+          isHovering = true;
+          floatImg.src = row.dataset.serviceImg;
+          curX = mouseX = e.clientX + 26;
+          curY = mouseY = e.clientY - 20;
+          floatBox.style.left = `${curX}px`;
+          floatBox.style.top = `${curY}px`;
+          floatBox.classList.add('visible');
+          if (!rafId) rafId = requestAnimationFrame(animateFloat);
+        });
+        row.addEventListener('mouseleave', () => {
+          isHovering = false;
+          floatBox.classList.remove('visible');
+        });
+      });
+    }
+
+    // ---------- Render The Cuts Expanding Gallery ----------
+    function renderCuts() {
+      const gallery = document.getElementById('cuts-gallery');
+      gallery.innerHTML = CUTS.map((cut, i) => `
+        <div class="cut-panel ${i === 0 ? 'active' : ''}" tabindex="0" role="button" aria-label="View ${cut.label}">
+          <img src="${cut.image}" alt="${cut.label} haircut at Moon Hair Saloon" class="bw-photo" />
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-ink/80 px-5 py-4 backdrop-blur-sm">
+            <div class="cut-meta flex items-center justify-between gap-2">
+              <span class="font-display text-base font-extrabold uppercase tracking-[-0.01em] text-white md:text-lg whitespace-nowrap">${cut.label}</span>
+              <span class="text-xs font-semibold text-white/55">${cut.tag}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      const panels = gallery.querySelectorAll('.cut-panel');
+      panels.forEach((panel) => {
+        panel.addEventListener('mouseenter', () => {
+          panels.forEach(p => p.classList.remove('active'));
+          panel.classList.add('active');
+        });
+        panel.addEventListener('click', () => {
+          panels.forEach(p => p.classList.remove('active'));
+          panel.classList.add('active');
+        });
+      });
+    }
+
+    // ---------- Render Barbers ----------
+    function renderBarbers() {
+      const grid = document.getElementById('barbers-grid');
+      grid.innerHTML = BARBERS.map((b) => `
+        <article class="barber-card overflow-hidden rounded-[24px] border hairline bg-white reveal">
+          <div class="aspect-[3/4] overflow-hidden bg-paper">
+            <img src="${b.image}" alt="${b.name}, barber at Moon Hair Saloon" class="bw-photo h-full w-full object-cover object-top" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-display text-2xl font-black uppercase tracking-[-0.02em] text-ink">${b.name}</h3>
+                <p class="mt-1 text-xs font-medium text-muted">${b.role}</p>
+              </div>
+              <span class="inline-flex items-center gap-1 rounded-full border hairline bg-paper px-3 py-1 text-xs font-bold text-ink">
+                <i data-lucide="star" class="h-3 w-3 fill-ink text-ink"></i>
+                ${b.rating}
+              </span>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t hairline pt-4">
+              <span class="text-xs font-semibold uppercase tracking-[0.12em] text-muted">${b.exp}</span>
+              <button type="button" data-barber-id="${b.id}" class="book-barber-btn inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2 text-xs font-semibold text-white transition-transform hover:scale-[1.04]">
+                Book ${b.id}
+                <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      grid.querySelectorAll('.book-barber-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.barber = btn.dataset.barberId;
+          const booked = getBookedSlots(state.dateKey, state.barber);
+          if (booked.has(state.time)) {
+            state.time = TIME_SLOTS.find(t => !booked.has(t)) || TIME_SLOTS[0];
+          }
+          renderBookingControls();
+          document.getElementById('booking').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    }
+
+    // ---------- Render Reviews ----------
+    function renderReviews() {
+      const track = document.getElementById('reviews-track');
+      track.innerHTML = REVIEWS.map((r) => `
+        <article class="flex w-[310px] shrink-0 flex-col justify-between rounded-[24px] border hairline bg-white p-7 sm:w-[370px]" style="scroll-snap-align: start;">
+          <div>
+            <div class="flex items-center gap-0.5 text-ink" aria-label="5 out of 5 stars">
+              <i data-lucide="star" class="h-4 w-4 fill-ink text-ink"></i>
+              <i data-lucide="star" class="h-4 w-4 fill-ink text-ink"></i>
+              <i data-lucide="star" class="h-4 w-4 fill-ink text-ink"></i>
+              <i data-lucide="star" class="h-4 w-4 fill-ink text-ink"></i>
+              <i data-lucide="star" class="h-4 w-4 fill-ink text-ink"></i>
+            </div>
+            <p class="mt-5 text-[15px] leading-relaxed text-ink">"${r.quote}"</p>
+          </div>
+          <div class="mt-7 flex items-center justify-between border-t hairline pt-4">
+            <span class="font-display text-sm font-extrabold uppercase tracking-[0.02em] text-ink">${r.name}</span>
+            <span class="rounded-full bg-paper px-3 py-1 text-[11px] font-semibold text-muted">${r.service}</span>
+          </div>
+        </article>
+      `).join('');
+
+      document.getElementById('reviews-prev').addEventListener('click', () => {
+        track.scrollBy({ left: -390, behavior: 'smooth' });
+      });
+      document.getElementById('reviews-next').addEventListener('click', () => {
+        track.scrollBy({ left: 390, behavior: 'smooth' });
+      });
+    }
+
+    // ---------- Render Booking Controls ----------
+    function renderBookingControls() {
+      // 1. Services
+      const svcContainer = document.getElementById('booking-services');
+      svcContainer.innerHTML = SERVICES.map((s) => `
+        <button
+          type="button"
+          data-id="${s.id}"
+          class="booking-pill rounded-full px-4 py-2.5 text-xs font-semibold sm:text-sm ${state.serviceId === s.id ? 'selected' : ''}"
+        >
+          ${s.name}
+        </button>
+      `).join('');
+      svcContainer.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.serviceId = btn.dataset.id;
+          renderBookingControls();
+        });
+      });
+
+      // 2. Barbers
+      const barContainer = document.getElementById('booking-barbers');
+      barContainer.innerHTML = BARBER_OPTIONS.map((b) => `
+        <button
+          type="button"
+          data-barber="${b}"
+          class="booking-pill rounded-full px-5 py-2.5 text-xs font-semibold sm:text-sm ${state.barber === b ? 'selected' : ''}"
+        >
+          ${b}
+        </button>
+      `).join('');
+      barContainer.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.barber = btn.dataset.barber;
+          const booked = getBookedSlots(state.dateKey, state.barber);
+          if (booked.has(state.time)) {
+            state.time = TIME_SLOTS.find(t => !booked.has(t)) || '';
+          }
+          renderBookingControls();
+        });
+      });
+
+      // 3. Dates
+      const dateContainer = document.getElementById('booking-dates');
+      dateContainer.innerHTML = DATES.map((d) => `
+        <button
+          type="button"
+          data-date="${d.key}"
+          class="booking-pill flex flex-col items-center rounded-[16px] px-2 py-2.5 text-center ${state.dateKey === d.key ? 'selected' : ''}"
+        >
+          <span class="text-[10px] font-semibold uppercase tracking-[0.08em] ${state.dateKey === d.key ? 'text-white/75' : 'text-muted'}">${d.weekday}</span>
+          <span class="mt-0.5 font-display text-lg font-black leading-none">${d.dayNum}</span>
+          <span class="mt-0.5 text-[10px] font-medium ${state.dateKey === d.key ? 'text-white/75' : 'text-muted'}">${d.month}</span>
+        </button>
+      `).join('');
+      dateContainer.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.dateKey = btn.dataset.date;
+          const booked = getBookedSlots(state.dateKey, state.barber);
+          if (booked.has(state.time)) {
+            state.time = TIME_SLOTS.find(t => !booked.has(t)) || '';
+          }
+          renderBookingControls();
+        });
+      });
+
+      // 4. Times
+      const bookedSlots = getBookedSlots(state.dateKey, state.barber);
+      const timeContainer = document.getElementById('booking-times');
+      timeContainer.innerHTML = TIME_SLOTS.map((t) => {
+        const isBooked = bookedSlots.has(t);
+        const isSelected = !isBooked && state.time === t;
+        return `
+          <button
+            type="button"
+            data-time="${t}"
+            ${isBooked ? 'disabled' : ''}
+            class="booking-pill rounded-full px-2 py-2.5 text-[11px] font-semibold sm:text-xs ${isSelected ? 'selected' : ''}"
+          >
+            ${t}
+          </button>
+        `;
+      }).join('');
+      timeContainer.querySelectorAll('button:not(:disabled)').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.time = btn.dataset.time;
+          renderBookingControls();
+        });
+      });
+
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const svc = SERVICES.find(s => s.id === state.serviceId) || SERVICES[0];
+      const dt = DATES.find(d => d.key === state.dateKey) || DATES[0];
+      const summary = document.getElementById('booking-summary');
+      const timePart = state.time ? `at ${state.time}` : '(pick a time)';
+      summary.textContent = `${svc.name} · Barber: ${state.barber} · ${dt.fullLabel} ${timePart}`;
+    }
+
+    // ---------- Booking Form Submit (WhatsApp) ----------
+    function setupBookingForm() {
+      const form = document.getElementById('booking-form');
+      const errEl = document.getElementById('booking-error');
+      const modal = document.getElementById('whatsapp-modal');
+      const modalMsg = document.getElementById('modal-message-preview');
+      const modalLink = document.getElementById('modal-wa-link');
+      const modalClose = document.getElementById('modal-close');
+      const modalCopy = document.getElementById('modal-copy-btn');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('client-name').value.trim();
+        const phone = document.getElementById('client-phone').value.trim();
+
+        if (!state.time) {
+          errEl.textContent = 'Please select an available time slot before confirming.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        if (name.length < 2) {
+          errEl.textContent = 'Please enter your name to reserve your chair.';
+          errEl.classList.remove('hidden');
+          document.getElementById('client-name').focus();
+          return;
+        }
+        if (phone.length < 7) {
+          errEl.textContent = 'Please enter a valid phone number.';
+          errEl.classList.remove('hidden');
+          document.getElementById('client-phone').focus();
+          return;
+        }
+        errEl.classList.add('hidden');
+
+        const svc = SERVICES.find(s => s.id === state.serviceId) || SERVICES[0];
+        const dt = DATES.find(d => d.key === state.dateKey) || DATES[0];
+
+        const message =
+          `Salam Moon Hair Saloon! I'd like to book a chair:\n` +
+          `Service: ${svc.name}\n` +
+          `Barber: ${state.barber}\n` +
+          `Date: ${dt.fullLabel}\n` +
+          `Time: ${state.time}\n` +
+          `Name: ${name}\n` +
+          `Phone: ${phone}`;
+
+        const waUrl = `https://wa.me/923246484971?text=${encodeURIComponent(message)}`;
+        modalMsg.textContent = message;
+        modalLink.href = waUrl;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        try {
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        } catch (err) {
+          // Modal fallback handles preview environments cleanly
+        }
+      });
+
+      modalClose.addEventListener('click', () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }
+      });
+      modalCopy.addEventListener('click', () => {
+        const text = modalMsg.textContent;
+        const finish = () => {
+          modalCopy.querySelector('span').textContent = 'Copied';
+          setTimeout(() => { modalCopy.querySelector('span').textContent = 'Copy'; }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(finish).catch(() => fallbackCopy(text, finish));
+        } else {
+          fallbackCopy(text, finish);
+        }
+      });
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      cb();
+    }
+
+    // ---------- Manifesto Word-by-Word Scroll Reveal ----------
+    function setupManifestoReveal() {
+      const el = document.getElementById('manifesto-text');
+      const words = el.textContent.trim().split(/\s+/);
+      el.innerHTML = words.map(w => `<span class="manifesto-word mr-[0.22em]">${w}</span>`).join('');
+      const wordSpans = el.querySelectorAll('.manifesto-word');
+
+      function updateManifesto() {
+        const rect = el.getBoundingClientRect();
+        const vh = window.innerHeight;
+        // Start revealing when top enters 85% viewport, finish at 28%
+        const start = vh * 0.85;
+        const end = vh * 0.28;
+        const progress = Math.max(0, Math.min(1, (start - rect.top) / (start - end)));
+        const activeCount = progress * wordSpans.length;
+        wordSpans.forEach((span, i) => {
+          const wordProgress = Math.max(0, Math.min(1, activeCount - i));
+          span.style.opacity = (0.2 + wordProgress * 0.8).toFixed(3);
+        });
+      }
+
+      window.addEventListener('scroll', updateManifesto, { passive: true });
+      window.addEventListener('resize', updateManifesto, { passive: true });
+      updateManifesto();
+    }
+
+    // ---------- Count-Up Stats ----------
+    function setupStatCounters() {
+      const counters = document.querySelectorAll('.stat-count');
+      const seen = new Set();
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting || seen.has(entry.target)) return;
+          seen.add(entry.target);
+          const el = entry.target;
+          const target = parseFloat(el.dataset.target);
+          const decimals = parseInt(el.dataset.decimals || '0', 10);
+          const suffix = el.dataset.suffix || '';
+          const duration = 1400;
+          const startTime = performance.now();
+
+          function tick(now) {
+            const elapsed = now - startTime;
+            const p = Math.min(1, elapsed / duration);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const val = target * eased;
+            el.textContent = (decimals > 0 ? val.toFixed(decimals) : Math.round(val)) + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+            else el.textContent = (decimals > 0 ? target.toFixed(decimals) : target) + suffix;
+          }
+          requestAnimationFrame(tick);
+        });
+      }, { threshold: 0.4 });
+
+      counters.forEach(c => observer.observe(c));
+    }
+
+    // ---------- Header Scroll & Mobile Menu ----------
+    function setupHeader() {
+      const header = document.getElementById('site-header');
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+
+      const onScroll = () => {
+        if (window.scrollY > 40) header.classList.add('scrolled');
+        else header.classList.remove('scrolled');
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      menuBtn.addEventListener('click', () => {
+        const open = menu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!open));
+      });
+      menu.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          menu.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // ---------- Subtle Hero Mouse Parallax ----------
+    function setupHeroParallax() {
+      const hero = document.getElementById('hero');
+      const wrap = document.getElementById('hero-parallax-wrap');
+      if (!hero || !wrap) return;
+      hero.addEventListener('mousemove', (e) => {
+        if (window.innerWidth < 768) return;
+        const rx = (e.clientX / window.innerWidth - 0.5) * 18;
+        const ry = (e.clientY / window.innerHeight - 0.5) * 14;
+        wrap.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
+        wrap.style.transition = 'transform 0.2s ease-out';
+      });
+      hero.addEventListener('mouseleave', () => {
+        wrap.style.transform = 'translate3d(0, 0, 0)';
+        wrap.style.transition = 'transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+      });
+    }
+
+    // ---------- Scroll Reveal Observer ----------
+    function setupScrollReveals() {
+      const els = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => observer.observe(el));
+    }
+
+
+    // ---------- Footer SVG MOON Monochrome Starfield ----------
+    function setupMoonSpaceStars() {
+      const container = document.getElementById('moon-svg-stars');
+      if (!container) return;
+      const svgNS = 'http://www.w3.org/2000/svg';
+      // Deterministic PRNG so the starfield looks balanced every load
+      let seed = 20261228;
+      const rand = () => {
+        seed = (seed * 1664525 + 1013904223) % 4294967296;
+        return seed / 4294967296;
+      };
+
+      const frag = document.createDocumentFragment();
+      // 150 layered stars inside MOON text bounds
+      for (let i = 0; i < 150; i++) {
+        const cx = (rand() * 1160 + 20).toFixed(1);
+        const cy = (rand() * 270 + 25).toFixed(1);
+        const r = i < 105 ? (rand() * 1.1 + 0.45).toFixed(2)
+                : i < 138 ? (rand() * 1.6 + 1.0).toFixed(2)
+                : (rand() * 1.9 + 1.5).toFixed(2);
+        const c = document.createElementNS(svgNS, 'circle');
+        c.setAttribute('cx', cx);
+        c.setAttribute('cy', cy);
+        c.setAttribute('r', r);
+        c.setAttribute('fill', i % 7 === 0 ? '#D4D4D4' : '#FFFFFF');
+        c.setAttribute('class', i % 2 === 0 ? 'moon-star-a' : 'moon-star-b');
+        c.style.setProperty('--dur', (2.6 + rand() * 3.8).toFixed(2) + 's');
+        c.style.setProperty('--delay', (-rand() * 5).toFixed(2) + 's');
+        frag.appendChild(c);
+      }
+
+      // 8 crisp 4-point sparkle stars for depth
+      for (let j = 0; j < 8; j++) {
+        const sx = rand() * 1020 + 90;
+        const sy = rand() * 210 + 55;
+        const arm = 6 + rand() * 6;
+        const inner = arm * 0.22;
+        const d = [
+          `M ${sx.toFixed(1)} ${(sy - arm).toFixed(1)}`,
+          `L ${(sx + inner).toFixed(1)} ${(sy - inner).toFixed(1)}`,
+          `L ${(sx + arm).toFixed(1)} ${sy.toFixed(1)}`,
+          `L ${(sx + inner).toFixed(1)} ${(sy + inner).toFixed(1)}`,
+          `L ${sx.toFixed(1)} ${(sy + arm).toFixed(1)}`,
+          `L ${(sx - inner).toFixed(1)} ${(sy + inner).toFixed(1)}`,
+          `L ${(sx - arm).toFixed(1)} ${sy.toFixed(1)}`,
+          `L ${(sx - inner).toFixed(1)} ${(sy - inner).toFixed(1)} Z`
+        ].join(' ');
+        const p = document.createElementNS(svgNS, 'path');
+        p.setAttribute('d', d);
+        p.setAttribute('fill', '#FFFFFF');
+        p.setAttribute('class', j % 2 === 0 ? 'moon-star-a' : 'moon-star-b');
+        p.style.setProperty('--dur', (3.0 + rand() * 3.2).toFixed(2) + 's');
+        p.style.setProperty('--delay', (-rand() * 4).toFixed(2) + 's');
+        frag.appendChild(p);
+      }
+
+      container.appendChild(frag);
+    }
+
+    // ---------- Init ----------
+    document.addEventListener('DOMContentLoaded', () => {
+      // Quick service strip buttons in hero
+      document.querySelectorAll('.quick-strip-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.serviceId = btn.dataset.quickService;
+          renderBookingControls();
+          document.getElementById('booking').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      // Nav pill active state toggle
+      document.querySelectorAll('.nav-pill-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          document.querySelectorAll('.nav-pill-link').forEach((el) => {
+            el.classList.remove('bg-ink', 'text-white', 'font-semibold');
+            el.classList.add('text-ink', 'font-medium');
+          });
+          link.classList.add('bg-ink', 'text-white', 'font-semibold');
+          link.classList.remove('text-ink', 'font-medium');
+        });
+      });
+
+      renderServices();
+      renderCuts();
+      renderBarbers();
+      renderReviews();
+      renderBookingControls();
+      setupBookingForm();
+      setupManifestoReveal();
+      setupStatCounters();
+      setupHeader();
+      setupHeroParallax();
+      setupScrollReveals();
+      setupMoonSpaceStars();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
